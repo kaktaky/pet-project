@@ -2,7 +2,7 @@
 Дневник питания     — FastAPI +        SQLite.
    
 Запуск:  pyth   on main.py      (и      ли: u    vicor    n m. ain:appn        --reload).   
-Переменные.               окруж    ения (.   н      еобязательн   ые):                  CALO  RIES_DB, HOST,     PORT
+Переменные.                     окруж    ения (.   н      еобязательн   ые):                  CALO  RIES_DB, HOST,     PORT
 """
 
 
